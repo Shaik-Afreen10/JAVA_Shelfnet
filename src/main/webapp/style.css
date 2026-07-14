@@ -1,0 +1,198 @@
+@charset "UTF-8";
+
+/* ===========================
+   GLOBAL PAGE STYLES
+   =========================== */
+
+/* Background - Soft parchment tone */
+body {
+    background: linear-gradient(135deg, #f5deb3, #d2b48c);
+    color: #3b2f2f;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+    padding-top: 80px;   /* space for fixed header */
+    padding-bottom: 70px; /* space for fixed footer */
+}
+
+/* Title - Burnt brown gradient like ink fade */
+h1, h2, h3 {
+    background: linear-gradient(90deg, #8b4513, #a0522d, #cd853f);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    margin: 20px 0;
+    letter-spacing: 1px;
+    text-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+/* Links - subtle antique gold hover */
+a {
+    color: #8b4513;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #cd853f;
+    text-decoration: underline;
+}
+
+/* ===========================
+   HEADER & NAVBAR
+   =========================== */
+
+header {
+    background: linear-gradient(90deg, #8b4513, #a0522d, #cd853f);
+    color: #fffaf0;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 1.6em;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav {
+    margin-top: 8px;
+}
+
+nav a {
+    color: #fffaf0;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 1em;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffebcd;
+    text-decoration: underline;
+}
+
+/* ===========================
+   FOOTER
+   =========================== */
+
+footer {
+    background: linear-gradient(90deg, #cd853f, #a0522d, #8b4513);
+    color: #fffaf0;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.95em;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+}
+
+/* ===========================
+   FORMS
+   =========================== */
+
+form {
+    max-width: 420px;
+    margin: 50px auto;
+    padding: 25px;
+    background: linear-gradient(160deg, #fff8dc, #f5deb3, #deb887);
+    border: 2px solid #8b4513;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(139,69,19,0.3);
+}
+
+input[type=text], 
+input[type=password], 
+input[type=email], 
+select, 
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #8b7355;
+    border-radius: 5px;
+    background-color: #fffaf0;
+    color: #3b2f2f;
+    font-family: inherit;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+input[type=submit], 
+.btn {
+    background: linear-gradient(90deg, #a0522d, #8b4513, #cd853f);
+    color: #fffaf0;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+}
+
+input[type=submit]:hover, 
+.btn:hover {
+    background: linear-gradient(90deg, #cd853f, #a0522d, #8b4513);
+    transform: translateY(-2px);
+}
+
+/* Checkbox & Radio */
+label, input[type=radio], input[type=checkbox] {
+    cursor: pointer;
+}
+
+/* ===========================
+   DASHBOARD ELEMENTS
+   =========================== */
+
+.book-card {
+    background: linear-gradient(135deg, #fffaf0, #f5deb3);
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 10px;
+    border: 1px solid #a0522d;
+    box-shadow: 0 0 10px rgba(139,69,19,0.2);
+    max-width: 500px;
+}
+
+.dashboard-btn {
+    background: linear-gradient(90deg, #deb887, #a0522d);
+    color: #fff;
+    padding: 8px 16px;
+    margin: 8px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dashboard-btn:hover {
+    background: linear-gradient(90deg, #a0522d, #cd853f);
+}
+
+/* ===========================
+   RESPONSIVE TWEAKS
+   =========================== */
+
+@media (max-width: 600px) {
+    header {
+        font-size: 1.2em;
+    }
+
+    nav a {
+        display: block;
+        margin: 6px 0;
+    }
+
+    form {
+        width: 85%;
+        margin: 30px auto;
+    }
+}
